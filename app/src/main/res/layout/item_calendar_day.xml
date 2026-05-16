@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="48dp"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="2dp"
+    android:background="?attr/selectableItemBackground">
+    <TextView
+        android:id="@+id/txtDay"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:gravity="center"
+        android:textSize="14sp"
+        android:textColor="#212121"/>
+    <View
+        android:id="@+id/eventDot"
+        android:layout_width="4dp"
+        android:layout_height="4dp"
+        android:background="@color/primary"
+        android:visibility="gone"/>
+</LinearLayout>

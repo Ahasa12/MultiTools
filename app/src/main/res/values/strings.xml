@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">MultiTool</string>
+
+    <!-- Tool Names -->
+    <string name="view">View</string>
+    <string name="list_view">List View</string>
+    <string name="grid_view">Grid View</string>
+    <string name="details_view">Details View</string>
+    <string name="filter">Filter</string>
+    <string name="share">Share</string>
+    <string name="delete">Delete</string>
+    <string name="tool_calculator">Calculator</string>
+    <string name="tool_calendar">Calendar</string>
+    <string name="tool_cleaner">Cleaner</string>
+    <string name="tool_clock">Clock</string>
+    <string name="tool_compass">Compass</string>
+    <string name="tool_download">Download Manager</string>
+    <string name="tool_file_manager">File Manager</string>
+    <string name="tool_leveler">Leveler</string>
+    <string name="tool_maps">Maps</string>
+    <string name="tool_media_player">Media Player</string>
+    <string name="tool_notes">Notes</string>
+    <string name="tool_pedometer">Pedometer</string>
+    <string name="tool_qrcode">QR Code</string>
+    <string name="tool_recorder">Recorder</string>
+    <string name="tool_remote">Remote Control</string>
+    <string name="tool_scanner">Scanner</string>
+    <string name="tool_speed_test">Speed Test</string>
+    <string name="tool_speedometer">Speedometer</string>
+    <string name="tool_translator">Translator</string>
+    <string name="tool_weather">Weather</string>
+    <string name="search">Search</string>
+    <string name="settings">Settings</string>
+    <string name="about">About</string>
+    <string name="help">Help</string>
+    <string name="refresh">Refresh</string>
+    <string name="sort">Sort</string>
+    <string name="sort_by_name">Sort by Name</string>
+    <string name="sort_by_date">Sort by Date</string>
+    <string name="sort_by_size">Sort by Size</string>
+    <string name="sort_by_type">Sort by Type</string>
+
+    <!-- Tool Descriptions -->
+    <string name="desc_calculator">Scientific calculator with history</string>
+    <string name="desc_calendar">Events, reminders and scheduling</string>
+    <string name="desc_cleaner">Clean junk files and free up space</string>
+    <string name="desc_clock">Alarm, stopwatch, timer and world clock</string>
+    <string name="desc_compass">GPS compass with coordinates</string>
+    <string name="desc_download">Download manager with queue support</string>
+    <string name="desc_file_manager">Browse, copy, move and manage files</string>
+    <string name="desc_leveler">Bubble level using device sensors</string>
+    <string name="desc_maps">Navigation and offline maps</string>
+    <string name="desc_media_player">Play video and audio in all formats</string>
+    <string name="desc_notes">Notes with images and cloud sync</string>
+    <string name="desc_pedometer">Step counter and health tracker</string>
+    <string name="desc_qrcode">Scan and generate QR codes</string>
+    <string name="desc_recorder">Voice and screen recorder</string>
+    <string name="desc_remote">Universal IR remote control</string>
+    <string name="desc_scanner">Document scanner with OCR</string>
+    <string name="desc_speed_test">Internet speed test</string>
+    <string name="desc_translator">Text, voice and camera translator</string>
+    <string name="desc_weather">Real-time weather and forecasts</string>
+
+</resources>

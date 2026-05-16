@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- Row 1 -->
+    <Button
+        android:id="@+id/btn7"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_columnWeight="1"
+        android:layout_row="0"
+        android:layout_column="0"
+        android:text="7"
+        style="@style/CalculatorButton" />
+
+    <Button
+        android:id="@+id/btn8"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_columnWeight="1"
+        android:layout_row="0"
+        android:layout_column="1"
+        android:text="8"
+        style="@style/CalculatorButton" />
+
+    <Button
+        android:id="@+id/btn9"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_columnWeight="1"
+        android:layout_row="0"
+        android:layout_column="2"
+        android:text="9"
+        style="@style/CalculatorButton" />
+
+    <!-- Row 2 -->
+    <Button
+        android:id="@+id/btn4"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_columnWeight="1"
+        android:layout_row="1"
+        android:layout_column="0"
+        android:text="4"
+        style="@style/CalculatorButton" />
+
+    <Button
+        android:id="@+id/btn5"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_columnWeight="1"
+        android:layout_row="1"
+        android:layout_column="1"
+        android:text="5"
+        style="@style/CalculatorButton" />
+
+    <Button
+        android:id="@+id/btn6"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_columnWeight="1"
+        android:layout_row="1"
+        android:layout_column="2"
+        android:text="6"
+        style="@style/CalculatorButton" />
+
+    <!-- Row 3 -->
+    <Button
+        android:id="@+id/btn1"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_columnWeight="1"
+        android:layout_row="2"
+        android:layout_column="0"
+        android:text="1"
+        style="@style/CalculatorButton" />
+
+    <Button
+        android:id="@+id/btn2"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_columnWeight="1"
+        android:layout_row="2"
+        android:layout_column="1"
+        android:text="2"
+        style="@style/CalculatorButton" />
+
+    <Button
+        android:id="@+id/btn3"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_columnWeight="1"
+        android:layout_row="2"
+        android:layout_column="2"
+        android:text="3"
+        style="@style/CalculatorButton" />
+
+    <!-- Row 4 -->
+    <Button
+        android:id="@+id/btnClear"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_columnWeight="1"
+        android:layout_row="3"
+        android:layout_column="0"
+        android:text="C"
+        style="@style/CalculatorButtonOperator" />
+
+    <Button
+        android:id="@+id/btn0"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_columnWeight="1"
+        android:layout_row="3"
+        android:layout_column="1"
+        android:text="0"
+        style="@style/CalculatorButton" />
+
+    <Button
+        android:id="@+id/btnDot"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_columnWeight="1"
+        android:layout_row="3"
+        android:layout_column="2"
+        android:text="."
+        style="@style/CalculatorButton" />
+
+    <!-- Row 5 -->
+    <Button
+        android:id="@+id/btnDelete"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_columnWeight="1"
+        android:layout_row="4"
+        android:layout_column="0"
+        android:text="⌫"
+        style="@style/CalculatorButtonOperator" />
+
+    <Button
+        android:id="@+id/btnEnter"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_columnWeight="2"
+        android:layout_row="4"
+        android:layout_column="1"
+        android:layout_columnSpan="2"
+        android:text="="
+        style="@style/CalculatorButtonEquals" />
+
+</merge>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/action_save" android:title="Save" android:showAsAction="never"/>
+    <item android:id="@+id/action_save_as" android:title="Save As" android:showAsAction="never"/>
+    <item android:id="@+id/action_undo" android:title="Undo" android:showAsAction="never"/>
+    <item android:id="@+id/action_redo" android:title="Redo" android:showAsAction="never"/>
+    <item android:id="@+id/action_find" android:title="Find" android:showAsAction="never"/>
+    <item android:id="@+id/action_replace" android:title="Replace" android:showAsAction="never"/>
+</menu>

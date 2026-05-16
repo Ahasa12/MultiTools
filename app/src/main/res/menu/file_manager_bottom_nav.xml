@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_files" android:icon="@drawable/ic_filemanager" android:title="Files"/>
+    <item android:id="@+id/nav_categories" android:icon="@drawable/ic_view_grid" android:title="Categories"/>
+    <item android:id="@+id/nav_storage" android:icon="@drawable/ic_settings" android:title="Storage"/>
+    <item android:id="@+id/nav_cloud" android:icon="@drawable/ic_wifi" android:title="Cloud"/>
+</menu>

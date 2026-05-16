@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Base Application Theme -->
+    <style name="Theme.MultiTool" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
+        <item name="colorOnPrimary">@color/text_on_primary</item>
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorSecondaryVariant">@color/secondary_dark</item>
+        <item name="colorOnSecondary">@color/text_on_secondary</item>
+        <item name="colorError">@color/error</item>
+        <item name="colorOnError">@color/white</item>
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+        <item name="android:navigationBarColor">?attr/colorSurface</item>
+        
+        <!-- TextAppearance -->
+        <item name="android:textViewStyle">@style/Widget.MultiTool.TextView</item>
+        <item name="android:buttonStyle">@style/Widget.MultiTool.Button</item>
+        <item name="android:editTextStyle">@style/Widget.MultiTool.EditText</item>
+        <item name="android:checkboxStyle">@style/Widget.MultiTool.CheckBox</item>
+        <item name="android:radioButtonStyle">@style/Widget.MultiTool.RadioButton</item>
+        <item name="android:switchStyle">@style/Widget.MultiTool.Switch</item>
+        <item name="android:spinnerStyle">@style/Widget.MultiTool.Spinner</item>
+        <item name="android:progressBarStyle">@style/Widget.MultiTool.ProgressBar</item>
+        <item name="android:seekBarStyle">@style/Widget.MultiTool.SeekBar</item>
+        
+        <item name="popupMenuStyle">@style/PopupMenuStyle</item>
+        <item name="actionOverflowMenuStyle">@style/OverflowMenuStyle</item>
+        <item name="android:popupMenuStyle">@style/PopupMenuStyle</item>
+        <!-- Fonts -->
+        
+    </style>
+
+    <!-- Dark Theme -->
+    <style name="Theme.MultiTool.Dark" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary_dark</item>
+        <item name="colorPrimaryVariant">@color/primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/secondary_dark</item>
+        <item name="colorSecondaryVariant">@color/secondary</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorError">@color/error</item>
+        <item name="colorOnError">@color/white</item>
+        <item name="android:colorBackground">@color/dark_background</item>
+        <item name="colorSurface">@color/dark_surface</item>
+        <item name="colorOnSurface">@color/dark_text_primary</item>
+        <item name="android:statusBarColor">@color/dark_background</item>
+        <item name="android:navigationBarColor">@color/dark_surface</item>
+        
+        <!-- Text Colors -->
+        <item name="android:textColorPrimary">@color/dark_text_primary</item>
+        <item name="android:textColorSecondary">@color/dark_text_secondary</item>
+        <item name="android:textColorHint">@color/dark_text_hint</item>
+    </style>
+
+    <!-- Button Styles -->
+    <style name="Widget.MultiTool.Button" parent="Widget.Material3.Button">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/text_on_primary</item>
+        <item name="cornerRadius">8dp</item>
+    </style>
+
+    <style name="Widget.MultiTool.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:textSize">16sp</item>
+        <item name="cornerRadius">8dp</item>
+    </style>
+
+    <style name="Widget.MultiTool.Button.Text" parent="Widget.Material3.Button.TextButton">
+        <item name="android:textSize">16sp</item>
+        <item name="cornerRadius">8dp</item>
+    </style>
+
+    <!-- EditText Style -->
+    <style name="Widget.MultiTool.EditText" parent="Widget.Material3.TextInputLayout.FilledBox">
+        <item name="android:textSize">16sp</item>
+        <item name="boxCornerRadiusTopStart">8dp</item>
+        <item name="boxCornerRadiusTopEnd">8dp</item>
+        <item name="boxCornerRadiusBottomStart">8dp</item>
+        <item name="boxCornerRadiusBottomEnd">8dp</item>
+    </style>
+
+    <!-- TextView Style -->
+    <style name="Widget.MultiTool.TextView" parent="android:Widget.TextView">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+
+    <!-- CardView Style -->
+    <style name="Widget.MultiTool.CardView" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardCornerRadius">12dp</item>
+        <item name="cardElevation">4dp</item>
+    </style>
+
+    <!-- Toolbar Style -->
+    <style name="Widget.MultiTool.Toolbar" parent="Widget.MaterialComponents.Toolbar">
+        <item name="android:background">?attr/colorPrimary</item>
+        <item name="titleTextColor">@color/white</item>
+        <item name="subtitleTextColor">@color/white</item>
+    </style>
+
+    <!-- TabLayout Style -->
+    <style name="Widget.MultiTool.TabLayout" parent="Widget.Material3.TabLayout">
+        <item name="tabTextColor">@color/text_secondary</item>
+        <item name="tabSelectedTextColor">?attr/colorPrimary</item>
+        <item name="tabIndicatorColor">?attr/colorPrimary</item>
+    </style>
+
+    <!-- BottomNavigationView Style -->
+    <style name="Widget.MultiTool.BottomNavigationView" parent="Widget.Material3.BottomNavigationView">
+        <item name="itemIconTint">@color/bottom_nav_colors</item>
+        <item name="itemTextColor">@color/bottom_nav_colors</item>
+        <item name="android:background">?attr/colorSurface</item>
+    </style>
+
+    <!-- CheckBox Style -->
+    <style name="Widget.MultiTool.CheckBox" parent="Widget.Material3.CompoundButton.CheckBox">
+        <item name="buttonTint">?attr/colorPrimary</item>
+    </style>
+
+    <!-- RadioButton Style -->
+    <style name="Widget.MultiTool.RadioButton" parent="Widget.Material3.CompoundButton.RadioButton">
+        <item name="buttonTint">?attr/colorPrimary</item>
+    </style>
+
+    <!-- Switch Style -->
+    <style name="Widget.MultiTool.Switch" parent="Widget.Material3.CompoundButton.Switch">
+        <item name="thumbTint">?attr/colorPrimary</item>
+        <item name="trackTint">@color/primary_light</item>
+    </style>
+
+    <!-- Spinner Style -->
+    <style name="Widget.MultiTool.Spinner" parent="Widget.AppCompat.Spinner">
+        <item name="android:textSize">14sp</item>
+        <item name="android:popupBackground">?attr/colorSurface</item>
+    </style>
+
+    <!-- ProgressBar Style -->
+    <style name="Widget.MultiTool.ProgressBar" parent="Widget.AppCompat.ProgressBar">
+        <item name="android:progressTint">?attr/colorPrimary</item>
+    </style>
+
+    <!-- SeekBar Style -->
+    <style name="Widget.MultiTool.SeekBar" parent="Widget.AppCompat.SeekBar">
+        <item name="android:progressTint">?attr/colorPrimary</item>
+        <item name="android:thumbTint">?attr/colorPrimary</item>
+    </style>
+
+    <!-- Dialog Style -->
+    <style name="Widget.MultiTool.Dialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="android:background">?attr/colorSurface</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <!-- Toolbar Popup Theme -->
+    <style name="ThemeOverlay.MultiTool.ToolbarPopup" parent="ThemeOverlay.Material3.Dark">
+        <item name="android:background">?attr/colorSurface</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <!-- Calculator Button Styles -->
+    <style name="CalculatorButton" parent="Widget.Material3.Button">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">72dp</item>
+        <item name="android:layout_margin">4dp</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:backgroundTint">@color/surface</item>
+        <item name="cornerRadius">8dp</item>
+    </style>
+
+    <style name="CalculatorButtonOperator" parent="CalculatorButton">
+        <item name="android:backgroundTint">@color/secondary</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+
+    <style name="CalculatorButtonEquals" parent="CalculatorButton">
+        <item name="android:backgroundTint">@color/primary</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+<style name="ShapeAppearanceOverlay.Material3.Button.Rounded">
+    <item name="cornerFamily">rounded</item>
+    <item name="cornerSize">50%</item>
+</style>
+
+    
+
+
+    <style name="AppTheme.PopupOverlay" parent="ThemeOverlay.AppCompat.Light">
+        <item name="android:textColor">#000000</item>
+    </style>
+    <style name="PopupMenuStyle" parent="Widget.AppCompat.PopupMenu">
+        <item name="android:popupBackground">#FFFFFF</item>
+    </style>
+    <style name="OverflowMenuStyle" parent="Widget.AppCompat.PopupMenu.Overflow">
+        <item name="android:popupBackground">#FFFFFF</item>
+        <item name="overlapAnchor">true</item>
+    </style>
+</resources>

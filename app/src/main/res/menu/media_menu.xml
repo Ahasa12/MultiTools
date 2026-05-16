@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/action_songs" android:title="Songs" android:showAsAction="never"/>
+    <item android:id="@+id/action_videos" android:title="Videos" android:showAsAction="never"/>
+    <item android:id="@+id/action_playlists" android:title="Playlists" android:showAsAction="never"/>
+    <item android:id="@+id/action_folders" android:title="Folders" android:showAsAction="never"/>
+</menu>

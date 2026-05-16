@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- App Theme Colors -->
+    <color name="primary">#4285F4</color>
+    <color name="primary_dark">#3367D6</color>
+    <color name="primary_light">#8AB4F8</color>
+    <color name="secondary">#34A853</color>
+    <color name="secondary_dark">#2E8B57</color>
+    <color name="accent">#EA4335</color>
+    <color name="warning">#FBBC05</color>
+    
+    <!-- Background Colors -->
+    <color name="background">#F5F5F5</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="error">#B00020</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_hint">#BDBDBD</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    <color name="text_on_secondary">#FFFFFF</color>
+    
+    <!-- Border Colors -->
+    <color name="border">#E0E0E0</color>
+    <color name="divider">#EEEEEE</color>
+    
+    <!-- Tool Category Colors -->
+    <color name="category_productivity">#4285F4</color>
+    <color name="category_media">#EA4335</color>
+    <color name="category_tools">#FBBC05</color>
+    <color name="category_utilities">#34A853</color>
+    <color name="category_network">#8E44AD</color>
+    <color name="category_system">#607D8B</color>
+    
+    <!-- Weather Colors -->
+    <color name="weather_sunny">#FFC107</color>
+    <color name="weather_cloudy">#90A4AE</color>
+    <color name="weather_rainy">#2196F3</color>
+    <color name="weather_stormy">#673AB7</color>
+    <color name="weather_snowy">#B3E5FC</color>
+    
+    <!-- Status Colors -->
+    <color name="status_success">#4CAF50</color>
+    <color name="status_error">#F44336</color>
+    <color name="status_warning">#FF9800</color>
+    <color name="status_info">#2196F3</color>
+    <color name="bottom_nav_colors">#B3B3B3</color>
+</resources>

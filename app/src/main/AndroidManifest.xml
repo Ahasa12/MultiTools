@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Permissions -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- Camera Features -->
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+    <uses-feature android:name="android.hardware.camera.autofocus" android:required="false" />
+    
+    <!-- Sensor Features -->
+    <uses-feature android:name="android.hardware.sensor.accelerometer" android:required="false" />
+    <uses-feature android:name="android.hardware.sensor.compass" android:required="false" />
+    <uses-feature android:name="android.hardware.sensor.gyroscope" android:required="false" />
+
+    
+    <!-- Storage -->
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" android:maxSdkVersion="32" tools:replace="android:maxSdkVersion"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="32" tools:ignore="ScopedStorage" tools:replace="android:maxSdkVersion"/>
+    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE" tools:ignore="ScopedStorage"/>
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES"/>
+    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO"/>
+    <uses-permission android:name="android.permission.READ_MEDIA_AUDIO"/>
+
+    <!-- Camera & Microphone -->
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+
+    <!-- Location -->
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+
+    <!-- Network -->
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE"/>
+
+    <!-- Screen Recording -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE"/>
+
+    <!-- System -->
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="android.permission.USE_EXACT_ALARM"/>
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+
+    <!-- Bluetooth -->
+    <uses-permission android:name="android.permission.BLUETOOTH"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_SCAN"/>
+
+    <!-- IR Blaster -->
+    <uses-permission android:name="android.permission.TRANSMIT_IR"/>
+
+    <!-- Phone -->
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES"/>
+    <uses-permission android:name="android.permission.REQUEST_DELETE_PACKAGES"/>
+
+    <!-- Activity Recognition (Pedometer) -->
+    <uses-permission android:name="android.permission.ACTIVITY_RECOGNITION"/>
+    <uses-permission android:name="android.permission.HIGH_SAMPLING_RATE_SENSORS"/>
+
+    <application
+        android:name="com.example.tool.MultiToolApplication"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MultiTool"
+        android:usesCleartextTraffic="true"
+        tools:targetApi="31">
+        
+        <!-- Main Activity -->
+        <activity
+            android:name="com.example.tool.MainActivity"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.MultiTool">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        
+        <!-- Tool Activities -->
+        <activity android:name="com.example.tool.tools.calculator.CalculatorActivity" />
+        <activity android:name="com.example.tool.tools.clock.ClockToolActivity" />
+        <activity android:name="com.example.tool.tools.filemanager.FileManagerActivity" />
+        <activity android:name="com.example.tool.tools.notes.NotesActivity" />
+        <activity android:name="com.example.tool.tools.calendar.CalendarToolActivity" />
+        <activity android:name="com.example.tool.tools.weather.WeatherToolActivity" />
+        <activity android:name="com.example.tool.tools.mediaplayer.MediaPlayerActivity" />
+        <activity android:name="com.example.tool.tools.scanner.CamScannerActivity" />
+        <activity android:name="com.example.tool.tools.maps.MapToolActivity" />
+        <activity android:name="com.example.tool.tools.translator.TranslatorActivity" />
+        <activity android:name="com.example.tool.tools.sensors.CompassActivity" />
+        <activity android:name="com.example.tool.tools.download.DownloadManagerActivity" />
+        <activity android:name="com.example.tool.tools.cleaner.CleanerActivity" />
+        <activity android:name="com.example.tool.tools.remote.RemoteControlActivity" />
+        <activity android:name="com.example.tool.tools.qrcode.QRCodeActivity" />
+        
+        <!-- Services -->
+        <service android:name="com.example.tool.services.DownloadService" />
+        <service android:name="com.example.tool.services.WeatherUpdateService" />
+        <service android:name="com.example.tool.services.LocationTrackingService" />
+        <service android:name="com.example.tool.services.BackgroundCleanupService" />
+        <service android:name="com.example.tool.services.MediaPlaybackService" />
+        <service android:name="com.example.tool.services.SyncService" />
+        
+        <!-- Providers -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+        
+        <!-- Meta-data -->
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="@string/google_maps_key" />
+        
+    
+        <activity android:name="com.example.tool.tools.notes.NoteEditorActivity"/>
+        <activity android:name="com.example.tool.tools.clock.ClockActivity"/>
+        <activity android:name="com.example.tool.tools.translator.CameraTranslator"/>
+        <activity android:name="com.example.tool.tools.health.PedometerActivity"/>
+        <activity android:name="com.example.tool.tools.recorder.VoiceRecorderActivity"/>
+        <activity android:name="com.example.tool.tools.recorder.ScreenRecorderActivity"/>
+        <activity android:name="com.example.tool.tools.network.NetworkAnalyzerActivity"/>
+        <activity android:name="com.example.tool.tools.network.SpeedTestActivity"/>
+        <activity android:name="com.example.tool.tools.documents.DocumentViewerActivity"/>
+        <activity android:name="com.example.tool.tools.documents.TextEditorActivity"/>
+        <activity android:name="com.example.tool.tools.converters.UnitConverterActivity"/>
+        <activity android:name="com.example.tool.tools.converters.FileConverterActivity"/>
+
+            <activity android:name="com.example.tool.tools.sensors.LevelerActivity"/>
+        <activity android:name="com.example.tool.tools.sensors.SpeedometerActivity"/>
+            <activity android:name="com.example.tool.tools.mediaplayer.VideoPlayerActivity" android:screenOrientation="sensor" android:configChanges="orientation|screenSize|keyboardHidden" android:supportsPictureInPicture="true" android:launchMode="singleTop"/>
+    </application>
+
+</manifest>
+
+
+
+
+
+
+

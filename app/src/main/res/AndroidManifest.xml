@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.example.tool">
+
+    <!-- Permissions -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.BLUETOOTH" />
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN" />
+    <uses-permission android:name="android.permission.NFC" />
+    <uses-permission android:name="android.permission.TRANSMIT_IR" />
+    <uses-permission android:name="android.permission.ACTIVITY_RECOGNITION" />
+    <uses-permission android:name="android.permission.BODY_SENSORS" />
+    <uses-permission android:name="android.permission.USE_BIOMETRIC" />
+    <uses-permission android:name="android.permission.USE_FINGERPRINT" />
+    <uses-permission android:name="com.android.launcher.permission.INSTALL_SHORTCUT" />
+
+    <!-- Features -->
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+    <uses-feature android:name="android.hardware.camera.autofocus" android:required="false" />
+    <uses-feature android:name="android.hardware.sensor.accelerometer" android:required="false" />
+    <uses-feature android:name="android.hardware.sensor.compass" android:required="false" />
+    <uses-feature android:name="android.hardware.sensor.gyroscope" android:required="false" />
+    <uses-feature android:name="android.hardware.sensor.stepcounter" android:required="false" />
+    <uses-feature android:name="android.hardware.sensor.stepdetector" android:required="false" />
+    <uses-feature android:name="android.hardware.consumerir" android:required="false" />
+    <uses-feature android:name="android.hardware.nfc" android:required="false" />
+
+    <application
+        android:name=".MultiToolApplication"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MultiTool"
+        android:usesCleartextTraffic="true"
+        tools:targetApi="31">
+
+        <!-- Main Activity -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.MultiTool">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Tool Activities -->
+        <activity android:name=".ui.tools.calculator.CalculatorActivity" />
+        <activity android:name=".ui.tools.clock.ClockToolActivity" />
+        <activity android:name=".ui.tools.filemanager.FileManagerActivity" />
+        <activity android:name=".ui.tools.notes.NotesActivity" />
+        <activity android:name=".ui.tools.calendar.CalendarToolActivity" />
+        <activity android:name=".ui.tools.weather.WeatherToolActivity" />
+        <activity android:name=".ui.tools.mediaplayer.MediaPlayerActivity" />
+        <activity android:name=".ui.tools.scanner.CamScannerActivity" />
+        <activity android:name=".ui.tools.maps.MapToolActivity" />
+        <activity android:name=".ui.tools.translator.TranslatorActivity" />
+        <activity android:name=".ui.tools.compass.CompassActivity" />
+        <activity android:name=".ui.tools.download.DownloadManagerActivity" />
+        <activity android:name=".ui.tools.cleaner.CleanerActivity" />
+        <activity android:name=".ui.tools.remote.RemoteControlActivity" />
+        <activity android:name=".ui.tools.qrcode.QRCodeActivity" />
+        <activity android:name=".ui.tools.sensors.LevelerActivity" />
+        <activity android:name=".ui.tools.sensors.SpeedometerActivity" />
+        <activity android:name=".ui.tools.health.PedometerActivity" />
+        <activity android:name=".ui.tools.recorder.ScreenRecorderActivity" />
+        <activity android:name=".ui.tools.recorder.VoiceRecorderActivity" />
+        <activity android:name=".ui.tools.network.SpeedTestActivity" />
+        <activity android:name=".ui.tools.converters.UnitConverterActivity" />
+        <activity android:name=".ui.tools.documents.DocumentViewerActivity" />
+        <activity android:name=".ui.tools.documents.TextEditorActivity" />
+        <activity android:name=".ui.tools.qrcode.QRScannerActivity" />
+
+        <!-- Services -->
+        <service android:name=".services.DownloadService" />
+        <service android:name=".services.WeatherUpdateService" />
+        <service android:name=".services.LocationTrackingService" />
+        <service android:name=".services.BackgroundCleanupService" />
+        <service android:name=".services.MediaPlaybackService" />
+        <service android:name=".services.SyncService" />
+        <service android:name=".tools.recorder.ScreenCaptureService" />
+
+        <!-- Receivers -->
+        <receiver android:name=".receivers.AlarmReceiver" />
+        <receiver android:name=".receivers.WeatherAlertReceiver" />
+
+        <!-- Providers -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+        <!-- Meta-data -->
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="@string/google_maps_key" />
+
+        <meta-data
+            android:name="preloaded_fonts"
+            android:resource="@array/preloaded_fonts" />
+
+    </application>
+
+</manifest>

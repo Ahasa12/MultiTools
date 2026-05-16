@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/action_home" android:title="Home" android:showAsAction="never"/>
+    <item android:id="@+id/action_downloads" android:title="Downloads" android:showAsAction="never"/>
+    <item android:id="@+id/action_images" android:title="Images" android:showAsAction="never"/>
+    <item android:id="@+id/action_documents" android:title="Documents" android:showAsAction="never"/>
+    <item android:id="@+id/action_audio" android:title="Audio" android:showAsAction="never"/>
+    <item android:id="@+id/action_storage_analysis" android:title="Storage" android:showAsAction="never"/>
+</menu>

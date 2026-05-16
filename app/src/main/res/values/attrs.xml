@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="SpeedView">
+        <attr name="speed_max" format="float"/>
+        <attr name="speedometer_backColor" format="color"/>
+        <attr name="lowSpeedColor" format="color"/>
+        <attr name="mediumSpeedColor" format="color"/>
+        <attr name="highSpeedColor" format="color"/>
+    </declare-styleable>
+    <declare-styleable name="CustomToolbar">
+        <attr name="toolbarTitle" format="string"/>
+        <attr name="showBackButton" format="boolean"/>
+        <attr name="showMenuButton" format="boolean"/>
+    </declare-styleable>
+</resources>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView 
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/cardViewTool"
+    android:layout_width="@dimen/tool_grid_item_width"
+    android:layout_height="@dimen/tool_grid_item_height"
+    android:layout_margin="@dimen/tool_grid_spacing"
+    app:cardCornerRadius="@dimen/cornerRadius_medium"
+    app:cardElevation="@dimen/elevation_small"
+    app:cardBackgroundColor="@color/primary">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="@dimen/spacing_small">
+
+        <!-- Premium Badge -->
+        <ImageView
+            android:id="@+id/imageViewPremium"
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:layout_gravity="end|top"
+            android:src="@drawable/ic_premium"
+            android:visibility="gone" />
+
+        <!-- Tool Icon -->
+        <ImageView
+            android:id="@+id/imageViewIcon"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:layout_gravity="center"
+            android:src="@drawable/ic_calculator"
+            android:tint="@color/white" />
+
+        <!-- Tool Name -->
+        <TextView
+            android:id="@+id/textViewName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_small"
+            android:text="Calculator"
+            android:textColor="@color/white"
+            android:textSize="12sp"
+            android:maxLines="2"
+            android:ellipsize="end"
+            android:textAlignment="center" />
+
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>
